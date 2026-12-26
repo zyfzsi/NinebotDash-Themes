@@ -1,0 +1,2337 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T21:19:17Z",
+  "registryRepo": "zyfzsi/NinebotDash-Themes",
+  "themes": [
+    {
+      "installId": "hot.alery315.edge_strike",
+      "id": "edge_strike",
+      "name": "EDGE STRIKE",
+      "shortTag": "RFT",
+      "subtitle": "Reforged / 100 km/h / 10000 W",
+      "description": "Reforged armor and timed visor shutters for Hornet (E), Falcon (D), Eclipse (S) and Shard (X1). Idle motion works without acceleration. Other gears use the Hornet layout.",
+      "author": "Trailblazer",
+      "authorUrl": null,
+      "license": "UNLICENSED",
+      "version": "1.3.0",
+      "minAppVersion": "1.7.1",
+      "appearance": "dark",
+      "brands": [
+        "ninebot"
+      ],
+      "screens": [
+        "5inch"
+      ],
+      "tags": [
+        "scifi",
+        "navigation"
+      ],
+      "repo": "https://github.com/alery315/ninebot-dash-themes",
+      "subpath": "themes/edge_strike",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "37bd66ab0b6e3995769d778545058e440f2a61ac",
+      "entryFile": "EdgeStrikeTheme.swift",
+      "entry": "drawEdgeStrikeTheme",
+      "nitroEntry": null,
+      "previewPath": "dist/previews/hot.alery315.edge_strike.jpg",
+      "packageSizeBytes": 1525904,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": false,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": true,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "dfc068484c03c6a1e8df000fc224bb6486457a33db865e5f21c3a818b60147bb",
+          "size": 1062
+        },
+        {
+          "path": "EdgeStrikeTheme.swift",
+          "sha256": "a9eeba1ccb8e3683752cc6e6bfd8d5ece5eb4c9ad97f341d5a99799f9f00b94d",
+          "size": 29202
+        },
+        {
+          "path": "assets/unit0.png",
+          "sha256": "09fe291a05fb8f20d6ffa9399dd2a9fbfc1168a062416adaa1d7f2d7ada93bf7",
+          "size": 351084
+        },
+        {
+          "path": "assets/unit1.png",
+          "sha256": "6756f8fc21e0a63048cdbac43773047e485d46368e0ac5c9ee11f34a34b925c0",
+          "size": 333016
+        },
+        {
+          "path": "assets/unit2.png",
+          "sha256": "0948aaf3f6a9924868b5262faf8f25059abbc12435e2a78dedc40e7b789dc733",
+          "size": 363704
+        },
+        {
+          "path": "assets/unit3.png",
+          "sha256": "cdebdf24e2a742bbda901ec356ae1ed8c886a41db56284f3e65b815b420673e0",
+          "size": 349119
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "2a9cc984855b0624821d5d1accdf04dccf4caa7eb248868517143a8f09d54a0f",
+          "size": 98717
+        }
+      ]
+    },
+    {
+      "installId": "hot.alery315.nightline_crimson",
+      "id": "nightline_crimson",
+      "name": "NIGHTLINE CRIMSON",
+      "shortTag": "UNL",
+      "subtitle": "Unleashed / 100 km/h / 10000 W",
+      "description": "Four instruments: Jade dragon (E), Kafka threads (A/D), SAM cockpit (S), eclipse blade (X1/X2). Animated visors and eyes, regenerative power, G response and English turn guidance.",
+      "author": "Trailblazer",
+      "authorUrl": null,
+      "license": "UNLICENSED",
+      "version": "2.0.2",
+      "minAppVersion": "1.7.1",
+      "appearance": "dark",
+      "brands": [
+        "ninebot"
+      ],
+      "screens": [
+        "5inch"
+      ],
+      "tags": [
+        "scifi",
+        "navigation"
+      ],
+      "repo": "https://github.com/alery315/ninebot-dash-themes",
+      "subpath": "themes/nightline_crimson",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "37bd66ab0b6e3995769d778545058e440f2a61ac",
+      "entryFile": "CrimsonTheme.swift",
+      "entry": "drawCrimsonTheme",
+      "nitroEntry": null,
+      "previewPath": "dist/previews/hot.alery315.nightline_crimson.jpg",
+      "packageSizeBytes": 2281060,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": false,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": true,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "56612b3f7fb1eace45e9912c72c48e90c31209cc46d7b345dd318833c9d4282e",
+          "size": 1754
+        },
+        {
+          "path": "CrimsonTheme.swift",
+          "sha256": "203dfdb86901f82ebb0e3a8d2ea952a0e27db3b97004cbb3a1937d67d1e73127",
+          "size": 31007
+        },
+        {
+          "path": "assets/art0.png",
+          "sha256": "0c8e6e5921ecc296238d26aac490c0461fec9c618cab84b4fe7846bb438d9dba",
+          "size": 508581
+        },
+        {
+          "path": "assets/art2.png",
+          "sha256": "a48ee0a3d7ab81e9483f1578635c3ee306cce9a7dae0162acd574a1733ab8983",
+          "size": 558771
+        },
+        {
+          "path": "assets/art3.png",
+          "sha256": "aa3d93ea52be5bcb5e1d891d06e968982e8d2b16494b4dbf8b99539c13ada347",
+          "size": 481781
+        },
+        {
+          "path": "assets/art4.png",
+          "sha256": "69d4093c38707513560cb1d9e8d2683b1bed3a9d2db72ac2bdb27a1d0766d7d2",
+          "size": 442236
+        },
+        {
+          "path": "assets/lid0f1.png",
+          "sha256": "760f7bcea79efe2c454357ec908e615c338f89feb190c840bf4beef491792ac9",
+          "size": 3992
+        },
+        {
+          "path": "assets/lid0f2.png",
+          "sha256": "b0550379f795d038296d71c11b89ecafb1b191d6afaece3fff6e56d832d463df",
+          "size": 4372
+        },
+        {
+          "path": "assets/lid2f1.png",
+          "sha256": "72237b2cd03b1261d28c881016aa4a7b2fa4cd1e0ca56041e54f313df805edef",
+          "size": 3139
+        },
+        {
+          "path": "assets/lid2f2.png",
+          "sha256": "e98861aecc99919013d48720ae9164c96c0368385182d04339103c2718ab9b65",
+          "size": 3461
+        },
+        {
+          "path": "assets/lid3f1.png",
+          "sha256": "f0afa60861f8a9a761cc7ea0c51cf8b236a6964582021fae742f1f166dabde08",
+          "size": 3661
+        },
+        {
+          "path": "assets/lid3f2.png",
+          "sha256": "b94b7e1030de34e1a0e39fabeb2ac82fea8ddcaed263fddf87dc9cd05aea598a",
+          "size": 4199
+        },
+        {
+          "path": "assets/lid4f1.png",
+          "sha256": "a2a2b93ed1af3c0822baaf3ba93420ee034ff56684c2ec88ae088ed2141fc48f",
+          "size": 2005
+        },
+        {
+          "path": "assets/lid4f2.png",
+          "sha256": "7d8f035fe546ebad2d2f122bafc120bfba39c8c9e0cdf9d60278fb993eef6d7d",
+          "size": 2143
+        },
+        {
+          "path": "assets/mech0.png",
+          "sha256": "fef81d4fccc7a2bb2f9eab06e06309a56cd5fc1754529183c0cfe6c364be0dab",
+          "size": 4643
+        },
+        {
+          "path": "assets/mech1.png",
+          "sha256": "6e3419d1e5bdcac53756e341796fe15c5c167905c709ac5c741fe842e39b0b96",
+          "size": 3884
+        },
+        {
+          "path": "assets/mech2.png",
+          "sha256": "c07886b78e06b16a563bffd62b377f480e38e55813300f4fa67762a105b87bcf",
+          "size": 4441
+        },
+        {
+          "path": "assets/mech3.png",
+          "sha256": "144f96c6c1970aa7145020cb9f4bb18f9466ea4dcd93f0c3c825bf2351bcb4b4",
+          "size": 4483
+        },
+        {
+          "path": "assets/mech4.png",
+          "sha256": "57cbf518b42b720adb0d9048f30c2e404661ce9450e8791679510e01236e91c4",
+          "size": 4719
+        },
+        {
+          "path": "assets/mech5.png",
+          "sha256": "7f6f51d7b0d15d178e4404534d96312236ea9e3de5887d66ebdcc3f7213c0b50",
+          "size": 3936
+        },
+        {
+          "path": "assets/mech6.png",
+          "sha256": "fcdb9edebabe815ec30f4b209edcbae0de1b7c3a814ffb40a0e36763a20c2149",
+          "size": 4588
+        },
+        {
+          "path": "assets/mech7.png",
+          "sha256": "33669b693deb854f1e9958ab7f1edc37496ab65617789fff80c9043f82102f3c",
+          "size": 4091
+        },
+        {
+          "path": "assets/mech8.png",
+          "sha256": "b022794588d2312cdcd46dea34c603dae85a7199c26cc901d4b81bdcac4b665c",
+          "size": 4815
+        },
+        {
+          "path": "assets/mech9.png",
+          "sha256": "f025166b9e49bee50bf2a172ce4d2107ec4d96485ec4770fdaf857700df1aa3e",
+          "size": 4608
+        },
+        {
+          "path": "assets/race0.png",
+          "sha256": "ae54320676211c381c0a4aa33243cac62ef189b931884086942199cb0c8384c1",
+          "size": 6506
+        },
+        {
+          "path": "assets/race1.png",
+          "sha256": "930914190ef5b64706d0af834d655421051ec13a5d9947caa856967e9eadeb09",
+          "size": 4242
+        },
+        {
+          "path": "assets/race2.png",
+          "sha256": "ed3d8f68d39e22ee5866ac66dd5f1d33d85beade07eeac0105e50dfae1b9d3a3",
+          "size": 5766
+        },
+        {
+          "path": "assets/race3.png",
+          "sha256": "a9aa5e3941cd4035ef15814b500f4161f06fef43abf5e5590c07b3ed577dcfba",
+          "size": 6940
+        },
+        {
+          "path": "assets/race4.png",
+          "sha256": "093275079cf89b71c329682e0bd0d00a1f44204e9faf184df88784e3070f8113",
+          "size": 4624
+        },
+        {
+          "path": "assets/race5.png",
+          "sha256": "f21332705831d7da5d80d101df34f614d26f0bcc9815b3d22696242866ab1e0c",
+          "size": 6277
+        },
+        {
+          "path": "assets/race6.png",
+          "sha256": "bf1d49d2124b837c9c5e348cfe7535e2029392ef2e1b24f9296528708edfab49",
+          "size": 7200
+        },
+        {
+          "path": "assets/race7.png",
+          "sha256": "91174d1940a9f37e17ca82c97f1ac5584587ef64843aeb3b4d1811ffa55d5d6e",
+          "size": 4453
+        },
+        {
+          "path": "assets/race8.png",
+          "sha256": "8010aa92f0e87443e615542a86acedaae799e8d6dca8f6a02e6d203c21739431",
+          "size": 7256
+        },
+        {
+          "path": "assets/race9.png",
+          "sha256": "e9167574d61da2ce1104801a4efa841415154da23319dc179458d19932b80a35",
+          "size": 7289
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "b1ded29eb3c9f90dc4f65a09f25c1ae2261a0a9efb0f7d105f0bb8dab1575ff7",
+          "size": 125197
+        }
+      ]
+    },
+    {
+      "installId": "hot.alery315.nightline_g_vivid",
+      "id": "nightline_g_vivid",
+      "name": "NIGHTLINE G",
+      "shortTag": "VIVID",
+      "subtitle": "Four riders / G response / 100 km/h / 10000 W",
+      "description": "A/E Kafka, D Xuan Quan, S Firefly, X1/X2 Berta III. Layered motion, independent blinking and longitudinal G lighting. Negative power activates mint recovery. For 5-inch Ninebot displays.",
+      "author": "Trailblazer",
+      "authorUrl": null,
+      "license": "UNLICENSED",
+      "version": "5.0.0",
+      "minAppVersion": "1.7.1",
+      "appearance": "dark",
+      "brands": [
+        "ninebot"
+      ],
+      "screens": [
+        "5inch"
+      ],
+      "tags": [
+        "scifi",
+        "navigation"
+      ],
+      "repo": "https://github.com/alery315/ninebot-dash-themes",
+      "subpath": "themes/nightline_g_vivid",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "37bd66ab0b6e3995769d778545058e440f2a61ac",
+      "entryFile": "NightlineTheme.swift",
+      "entry": "drawNightlineTheme",
+      "nitroEntry": null,
+      "previewPath": "dist/previews/hot.alery315.nightline_g_vivid.jpg",
+      "packageSizeBytes": 1767392,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": false,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": true,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "a3ece51c79de448262e5cefa98519558ba221bdc6078e33bfbfa1c058e3e1473",
+          "size": 1446
+        },
+        {
+          "path": "NightlineTheme.swift",
+          "sha256": "1729e80c13776516ed4f5024f5692043e2fe1b708957072e64d9436b1412f532",
+          "size": 34302
+        },
+        {
+          "path": "assets/body0.png",
+          "sha256": "4d733b405d3ecae8059c24971e6fcc24c68952dfa82e2bad7ab52002baeb32ab",
+          "size": 229668
+        },
+        {
+          "path": "assets/body2.png",
+          "sha256": "84d0cbc699929375115fdc22776df0283c591a73c1a10952fb9ae0126ebe2aee",
+          "size": 243704
+        },
+        {
+          "path": "assets/body3.png",
+          "sha256": "d210ba2a3f5190b45056e43961a060ce9e37d998dab81d912ef6e64b6a920a3b",
+          "size": 245673
+        },
+        {
+          "path": "assets/body4.png",
+          "sha256": "10a1b124a91f9bb56dbd8e9247673c9d628801813fa777e545d3d145a1eeb96d",
+          "size": 228380
+        },
+        {
+          "path": "assets/engraving.png",
+          "sha256": "4ce22b06cd33b0ebcb15fb10da307c50d57d09c61649d7af88177a1720c80fcb",
+          "size": 303398
+        },
+        {
+          "path": "assets/express.png",
+          "sha256": "684abc33c7c6ba71d48bf78fd2d6b221317868bb65edecaaa5799afa1b341de3",
+          "size": 17163
+        },
+        {
+          "path": "assets/lid0f1.png",
+          "sha256": "becb1bfdd47fb2aaebc0f253a9b7aaaf5c0b211f283e1da8bcaa9ad63b9d220e",
+          "size": 3086
+        },
+        {
+          "path": "assets/lid0f2.png",
+          "sha256": "dc38cf126f7dc5caf10e36f38a5e8e45430ce7c4939dfcfd001a452b20372e2a",
+          "size": 3144
+        },
+        {
+          "path": "assets/lid2f1.png",
+          "sha256": "bbb118f0fb0ac2fa0fda745b5451ab531e428532711b53eee8fb2e15572ead57",
+          "size": 2476
+        },
+        {
+          "path": "assets/lid2f2.png",
+          "sha256": "4eadcba573e0fb15620ed146e6d3b4c8a14c3c47c702e9857bd433f75a0ec3b7",
+          "size": 2705
+        },
+        {
+          "path": "assets/lid3f1.png",
+          "sha256": "08b96208673817af8e4612384941088e9919e1412524089fd36d4345b0ef8aab",
+          "size": 3036
+        },
+        {
+          "path": "assets/lid3f2.png",
+          "sha256": "95930163450ab0c2277932170aeef1d49b710dccf4952f58377cd74e441d89a3",
+          "size": 3121
+        },
+        {
+          "path": "assets/lid4f1.png",
+          "sha256": "a71ad2522148a55c9405742e1fac8b72654129f73064a87f379e497db23e9b07",
+          "size": 2278
+        },
+        {
+          "path": "assets/lid4f2.png",
+          "sha256": "dfdc59bb9b3890e66da1c62b02aa773d4e1173bcbfa4a1df5c8918d186530c43",
+          "size": 2453
+        },
+        {
+          "path": "assets/sky0.png",
+          "sha256": "fa507923750c40a90f5669454d02721ed05fd99ad3d2c75fb3d6a872d238083d",
+          "size": 74230
+        },
+        {
+          "path": "assets/sky2.png",
+          "sha256": "6b7607a10bb3557baa928d9e66a4347020edba09f5034339767e9198dbffb5a3",
+          "size": 74921
+        },
+        {
+          "path": "assets/sky3.png",
+          "sha256": "b5f4073fcce362863d3aaf64d137dd35f29897826c271a8ede1e5f23d71d06c6",
+          "size": 77131
+        },
+        {
+          "path": "assets/sky4.png",
+          "sha256": "e627550338ba7f5da50840f0d13733befe50eac2a6b3f109234d9c795ad247bd",
+          "size": 79402
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "a5de5a673c45777ef55f2f2e488c96bff46fb2bbdad97d497881db36bd4c9c37",
+          "size": 135675
+        }
+      ]
+    },
+    {
+      "installId": "hot.dowevip.sixstars_alive",
+      "id": "sixstars_alive",
+      "name": "SIX STARS ALIVE",
+      "shortTag": "六星通缉",
+      "subtitle": "六星通缉动态版",
+      "description": "独立 FluxVM 动态仪表。湿地晨景、艺术街区、夜城窗格、独立大地图导航与地下隧道 NOS 六星警戒。",
+      "author": "dowevip",
+      "authorUrl": "https://github.com/dowevip",
+      "license": "GPL-3.0-only",
+      "version": "1.1.0",
+      "minAppVersion": "1.7.1",
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "racing",
+        "navigation"
+      ],
+      "repo": "https://github.com/dowevip/NinebotDash-Theme-SixStarsAlive",
+      "subpath": "",
+      "mirrors": [
+        "https://gitee.com/dowevip/NinebotDash-Theme-SixStarsAlive"
+      ],
+      "ref": "main",
+      "commitSha": "ab5996672fd56e5242beb7c6860be4ec0d7cc404",
+      "entryFile": "SixStarsAliveTheme.swift",
+      "entry": "drawSixStarsAliveTheme",
+      "nitroEntry": "drawSixStarsAliveNitro",
+      "previewPath": "dist/previews/hot.dowevip.sixstars_alive.jpg",
+      "packageSizeBytes": 5909778,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": true,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "e077b3e512ed4c879d0e984ef8c6d1cfc05e8458ec9dbc3ab5be523cae096dd1",
+          "size": 1620
+        },
+        {
+          "path": "SixStarsAliveTheme.swift",
+          "sha256": "3987e204b567bbd451855ac6e9bd3f0254aebaa8b83bcea8968976f802883086",
+          "size": 106038
+        },
+        {
+          "path": "assets/alive_canopy.png",
+          "sha256": "0caf3fd8213a0d47eabda5d2309501e58dc386195de2b6ee6bad0b9bc89582d8",
+          "size": 100020
+        },
+        {
+          "path": "assets/alive_coast.jpg",
+          "sha256": "6820252d9a71637d663c6875de3e56e3d13d83c3ab91037695409a758afaf0a9",
+          "size": 397002
+        },
+        {
+          "path": "assets/alive_district.jpg",
+          "sha256": "a162eef430de5f0cea1c73d7171817891c5ee40c0ff2c29ae7ffb9d78915e0bc",
+          "size": 494092
+        },
+        {
+          "path": "assets/alive_duo.png",
+          "sha256": "39b2293f6b10490f1d90462da33ef49e9a626492327ac9d58995c30fb3231e8f",
+          "size": 673160
+        },
+        {
+          "path": "assets/alive_facade_east.png",
+          "sha256": "15e6c49ac5f4d4a1ffa7256a965694dea032677de207bfab369cbad0f0b71bae",
+          "size": 329915
+        },
+        {
+          "path": "assets/alive_facade_reflect.png",
+          "sha256": "93b4e484798b4895a442fbc0bdfc56a5d06685a7b3c28c458e55267a493cef9c",
+          "size": 165646
+        },
+        {
+          "path": "assets/alive_facade_west.png",
+          "sha256": "9d6cd2b8e2ec44680cfd033bb221c78d38cedb78113c149bdcf1919381a7551b",
+          "size": 293425
+        },
+        {
+          "path": "assets/alive_fronds.png",
+          "sha256": "733abf00a460ded022e81256f8033b59e05073a1b4014f3fef7432ee0464e04d",
+          "size": 320191
+        },
+        {
+          "path": "assets/alive_man.png",
+          "sha256": "c0a05be10867799c611fc22faf871f3b846e575d415033ad215a452e650e802d",
+          "size": 646900
+        },
+        {
+          "path": "assets/alive_midnight.jpg",
+          "sha256": "3ead94622fdf3f8b5638bfbc733db73feea4b1c16e50c4e1832cec24f935fc92",
+          "size": 473010
+        },
+        {
+          "path": "assets/alive_reeds.png",
+          "sha256": "4a6e025121c2bd1ba66fe465fdd788a6099d6dc5dc2a9d4b05b9aba7fea79c57",
+          "size": 313707
+        },
+        {
+          "path": "assets/alive_ripple.png",
+          "sha256": "57f9973aeddc8222f5aa43198f655ed684f22a2ce90e8b2679fbdb13ced7793e",
+          "size": 232493
+        },
+        {
+          "path": "assets/alive_tunnel.jpg",
+          "sha256": "926df58e1e0fa741cf649286e6c9941d2e6021ee80996724bb5bf64197722371",
+          "size": 208588
+        },
+        {
+          "path": "assets/alive_tunnel_glint.png",
+          "sha256": "d27f0d6b119dfceaa4ae74bbe1b5ae84ea312f2da88fc265ecf1e70f4237d98a",
+          "size": 45950
+        },
+        {
+          "path": "assets/alive_wetlands.jpg",
+          "sha256": "5ff05a0d76fa49bc27092a39f7fe0fb7b2a859083234d19877252defd8eaf4e1",
+          "size": 306613
+        },
+        {
+          "path": "assets/alive_woman.png",
+          "sha256": "538a9b44e19c7e7aaa65ce9269496ff58386f8f943eb21a2711f984fece7b588",
+          "size": 611865
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "23d88e43387e06e9e03ba05425a32c4a5cf6fc767ca98f1d0d178e00e7871162",
+          "size": 189543
+        }
+      ]
+    },
+    {
+      "installId": "hot.emilitiy.eva_nerv_console",
+      "id": "eva_nerv_console",
+      "name": "EVA 终端",
+      "shortTag": "NERV",
+      "subtitle": "蜂窝底纹 · 档位立绘 · G值曲线",
+      "description": "以 NERV 座舱界面为语言的无框仪表：全屏蜂窝底纹、45° 危险斜纹、琥珀单线描边与切角面板；档位收进六边形徽章并按档切换明日香/二号机立绘，中段是机体 G 值曲线、同步率与红/绿负载条；驻车、低电、耗尽、充电各状态有独立横幅板，斜纹右滑循环。",
+      "author": "Duang",
+      "authorUrl": "https://github.com/Emilitiy",
+      "license": "GPL-3.0-only",
+      "version": "1.6.2",
+      "minAppVersion": "1.7.0",
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "scifi",
+        "mechanical"
+      ],
+      "repo": "https://github.com/Emilitiy/NineBot-theme-eva-asuka",
+      "subpath": "",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "a24f778fcadaa32af53415a901261f475c1e86b6",
+      "entryFile": "EvaNervConsole.swift",
+      "entry": "drawEvaConsoleTheme",
+      "nitroEntry": "drawEvaNitroEffect",
+      "previewPath": "dist/previews/hot.emilitiy.eva_nerv_console.jpg",
+      "packageSizeBytes": 3432771,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": true,
+        "usesGear": true,
+        "nitroOpaqueTakeover": true,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "c9894fb31183036b50545f5707a6ffaebf47f34027e6ff9a069fc4eb1d337c27",
+          "size": 1517
+        },
+        {
+          "path": "EvaNervConsole.swift",
+          "sha256": "4ae5a5cc3833cad7e70d7386cb138adce9284da1edc08bff6e7f9a6cf0aa91c8",
+          "size": 121399
+        },
+        {
+          "path": "assets/evaconsole_02.png",
+          "sha256": "de8c13a3bc7b71ec77f162428c65e14dbc8c91d01189f4a2db0d2d41ac861e41",
+          "size": 245238
+        },
+        {
+          "path": "assets/evaconsole_02_berserk.png",
+          "sha256": "32e7411ba9ca96e79b141ba187bd3378cb18b5c57197695bdf960d158cf5f705",
+          "size": 565563
+        },
+        {
+          "path": "assets/evaconsole_asuka_casual.png",
+          "sha256": "0b8003a6e6bc1fbf9263b78957e8e30e71eda4ecc2887f4962dbf77a59fbd3cd",
+          "size": 300267
+        },
+        {
+          "path": "assets/evaconsole_asuka_coast.png",
+          "sha256": "2cd042b3283c878eb4741b73e26903cd1d3569dec8bc1460fccb81fe79a74841",
+          "size": 724764
+        },
+        {
+          "path": "assets/evaconsole_asuka_x2.png",
+          "sha256": "3870f13827738f7b3f795e7dbf647c7a60b91af3d657ed912bd0cf5a2f4f57d2",
+          "size": 513345
+        },
+        {
+          "path": "assets/evaconsole_asuka_white.png",
+          "sha256": "1991f181fb486428fecd58b000ea42c54869a1de7323292abf948789546f080d",
+          "size": 611492
+        },
+        {
+          "path": "assets/evaconsole_asuka_school.png",
+          "sha256": "df5b268c3f23bd71234265fe27f0d3994eaf6df235ce38a003c30b3f61cd2940",
+          "size": 279763
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "d7f07d9e8f165a066dd720cd2d9ae7891ebafb6b94fcf915b97a5a2c5be58d74",
+          "size": 69423
+        }
+      ]
+    },
+    {
+      "installId": "hot.pearlboi111.dust_stage",
+      "id": "dust_stage",
+      "name": "DUST STAGE · JACK WALL /",
+      "shortTag": "JACK",
+      "subtitle": "JACKBOYS · 透明路线导航",
+      "description": "车速右侧的闪电上透明叠加路线，路名与距离居中显示在路线下方。白色斜切竞速字、银灰压边和本程机械里程窗。黄色跑车标记车速，BMS 与外控功率内嵌在速度尺上沿，越过 40 km/h 触发四秒全屏 STRAIGHT UP。",
+      "author": "pearlboi",
+      "authorUrl": "https://github.com/pearlboi111",
+      "license": "UNLICENSED",
+      "version": "1.13.0",
+      "minAppVersion": "1.7.0",
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "racing",
+        "navigation"
+      ],
+      "repo": "https://github.com/pearlboi111/ninebot-theme-jack-wall",
+      "subpath": "",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "80f46aa3e11f96686ff828781728aaace91c541e",
+      "entryFile": "DustStageTheme.swift",
+      "entry": "drawDustStageTheme",
+      "nitroEntry": null,
+      "previewPath": "dist/previews/hot.pearlboi111.dust_stage.jpg",
+      "packageSizeBytes": 3650466,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": false,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": false,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "cb37b30fb4419fa899a7559a9dbd3df8abf6ac222b546fe43520bf4e16173e85",
+          "size": 1323
+        },
+        {
+          "path": "DustStageTheme.swift",
+          "sha256": "18bbb0bc7094f8c2fbf1afd950cee19938ebb8b234889c4eadb6f85b582cabfe",
+          "size": 38317
+        },
+        {
+          "path": "assets/tour_wall.jpg",
+          "sha256": "c0d35e59aaf4eb916477d225cabddb8c396ecd2b2ba22b7f47100eccbc716d2d",
+          "size": 457786
+        },
+        {
+          "path": "assets/straight_up.png",
+          "sha256": "ecfe171fb8d084f133145d69c710c314893293095bedf6d8cce81a6350d2763c",
+          "size": 92392
+        },
+        {
+          "path": "assets/portrait_0.jpg",
+          "sha256": "d902fe3694001c562f8d0a13a52d82bee7a6255ab3ed240bba46ee28f98ffe34",
+          "size": 713454
+        },
+        {
+          "path": "assets/portrait_1.jpg",
+          "sha256": "097af5f998bc07720bd718568d45170d11c8009a03624ddc3a718aed14e522f6",
+          "size": 709783
+        },
+        {
+          "path": "assets/portrait_2.jpg",
+          "sha256": "fed2b39f86ec199fafbf33a5c89f005a9ed3797881d45de4ee41b39b7ff486a9",
+          "size": 714267
+        },
+        {
+          "path": "assets/portrait_3.jpg",
+          "sha256": "be3fae9e9e4cd0968f446c1949f850febef5d7b0a2c5d49e799ef7650b05a6c7",
+          "size": 707861
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "3a6f1d4bc90a7888b36e0642fdd41a7883905429f6231faa605f169055588710",
+          "size": 215283
+        }
+      ]
+    },
+    {
+      "installId": "hot.pearlboi111.nitrous_19",
+      "id": "nitrous_19",
+      "name": "NITROUS · No.19",
+      "shortTag": "N2O",
+      "subtitle": "Don Toliver · 白昼耐力赛",
+      "description": "白色赛车大灯，背景与路面光轨在减速时转为冰蓝，稳速后渐回红色。支持呼吸、慢眨眼、透明导航与耐力赛计时栏。",
+      "author": "pearlboi",
+      "authorUrl": "https://github.com/pearlboi111",
+      "license": "UNLICENSED",
+      "version": "2.3.0",
+      "minAppVersion": "1.7.0",
+      "appearance": "light",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "racing",
+        "navigation"
+      ],
+      "repo": "https://github.com/pearlboi111/ninebot-theme-nitrous-19",
+      "subpath": "",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "1552702c486abd0738c29c0e0b42a51a242b12fc",
+      "entryFile": "NitrousTheme.swift",
+      "entry": "drawNitrousTheme",
+      "nitroEntry": null,
+      "previewPath": "dist/previews/hot.pearlboi111.nitrous_19.jpg",
+      "packageSizeBytes": 1907692,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": false,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": false,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "32f9a69fcc65a8c179477aa8f47bf97d8e2c03c909e5860dbb30afe467512100",
+          "size": 1114
+        },
+        {
+          "path": "NitrousTheme.swift",
+          "sha256": "5dfc2d82a325376c3e96af2d511ae0bbaaabdc1193e7f4dbe88d455edf984f5f",
+          "size": 34852
+        },
+        {
+          "path": "assets/pitlane.jpg",
+          "sha256": "ec839464e49e1c88adf9b6f75b13f967294b1c087ce7db3234f7b09802f7dc11",
+          "size": 313098
+        },
+        {
+          "path": "assets/breath.jpg",
+          "sha256": "d0416c97d56ed34ea064b9375c7b0bbffc3b2e6cc78251bbfa6b1b9f882b7586",
+          "size": 1102357
+        },
+        {
+          "path": "assets/eyelids.png",
+          "sha256": "9a853f8e3d7e78baa73a2b7aef2c12b2df72b11d215660e975e2fe1ab5a059eb",
+          "size": 74183
+        },
+        {
+          "path": "assets/cooling.png",
+          "sha256": "59b285b62d317951aa1abd94c411f37fb95c1d070ea70c1df6701a2d47ee3809",
+          "size": 250599
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "73c7692522437202ffcc105f9ce1e844c837e87af6fa63905c9a218a72e72964",
+          "size": 131489
+        }
+      ]
+    },
+    {
+      "installId": "hot.silencexsj.dragon_ball_ssj",
+      "id": "dragon_ball_ssj",
+      "name": "七龙珠·超赛",
+      "shortTag": "超赛觉醒",
+      "subtitle": "黑发蓄力，金焰升腾，雷光破空",
+      "description": "悟空立于夜幕下的玄武岩擂台。随车速从黑发常态突破到超级赛亚人，再到超二。支持高德骑行导航、胎压监测、功率与纵向 G 值切换及专属氮气特效。",
+      "author": "SilenceXSJ",
+      "authorUrl": "https://github.com/SilenceXSJ",
+      "license": "UNLICENSED",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.8",
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "racing",
+        "navigation"
+      ],
+      "repo": "https://github.com/SilenceXSJ/NinebotDash-Theme",
+      "subpath": "themes/dragon_ball_ssj",
+      "mirrors": [
+        "https://gitee.com/SilenceXSJ/NinebotDash-Theme"
+      ],
+      "ref": "main",
+      "commitSha": "7b152ee577cb88c0a4cd137c046b6836136aec31",
+      "entryFile": "DragonBallSSJTheme.swift",
+      "entry": "drawDragonBallSSJTheme",
+      "nitroEntry": "drawDragonBallSSJNitro",
+      "previewPath": "dist/previews/hot.silencexsj.dragon_ball_ssj.jpg",
+      "packageSizeBytes": 2019927,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": false,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "399f8b48abfd86fba11065e6bed8b7f46fb60fdeded41703eb078d06dcb0def3",
+          "size": 1357
+        },
+        {
+          "path": "DragonBallSSJTheme.swift",
+          "sha256": "e75f784c61b5d5895338c12651fc26760e29e118f65220981fe6d3c88228f4f4",
+          "size": 54626
+        },
+        {
+          "path": "assets/bg_basalt.jpg",
+          "sha256": "049a9177b06ad040b672e761fa794024aeb8caa2d5e70bc9409fbfa4c91005f2",
+          "size": 162500
+        },
+        {
+          "path": "assets/goku_base.webp",
+          "sha256": "0e7687ed5d3228788e6969149041abf1d0da700a53f2931000e98cbf81c36352",
+          "size": 383076
+        },
+        {
+          "path": "assets/goku_ssj1.webp",
+          "sha256": "1bf404ceca590639612d5f5f38b502c9427b8e6e0834bdb1d627583d830dc5bb",
+          "size": 415088
+        },
+        {
+          "path": "assets/goku_ssj2.webp",
+          "sha256": "0f64f90dbaf2324c40e18eae2681f938ad8a0ab954ca2bcde1fab383d3910e82",
+          "size": 422656
+        },
+        {
+          "path": "assets/aura_ssj1.webp",
+          "sha256": "275dcad57f29b8744b1fcabb74fe8aac0f276309be43f9142c242ba230a87789",
+          "size": 151842
+        },
+        {
+          "path": "assets/aura_ssj2.webp",
+          "sha256": "203e170d7244a868ff57ebe247fdc6b11201687ef0d8effe4e70bf869b97e06e",
+          "size": 197782
+        },
+        {
+          "path": "assets/db_rocks.webp",
+          "sha256": "1ce68ad2734695c3a8cc88e44252c6c2308f8c99ffde7f0a8fbe15a72fe92208",
+          "size": 50904
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "7dab0f3915afe8a59a928eadbd383cce713ac2df6b51f2c7435c6d35ab06a94f",
+          "size": 180096
+        }
+      ]
+    },
+    {
+      "installId": "hot.silencexsj.eva",
+      "id": "eva",
+      "name": "EVA",
+      "shortTag": "六档座舱",
+      "subtitle": "绫波零、明日香与碇真嗣 · 初号机与贰号机接战",
+      "description": "A/E 档由绫波零驾驶零号机助力与节能巡航，D 档保留经典红服明日香的单姿态、呼吸与双眼同步眨动。S 档切入碇真嗣的运动座舱，X1 唤醒初号机，X2 进入暴走贰号机。六种目标档转场随实车档位触发，P 档暂用 D 档画面。",
+      "author": "SilenceXSJ",
+      "authorUrl": "https://github.com/SilenceXSJ",
+      "license": "GPL-3.0-only",
+      "version": "1.0.4",
+      "minAppVersion": null,
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "scifi",
+        "mechanical",
+        "racing"
+      ],
+      "repo": "https://github.com/SilenceXSJ/NinebotDash-Theme-EVA",
+      "subpath": "",
+      "mirrors": [
+        "https://gitee.com/SilenceXSJ/NinebotDash-Theme-EVA"
+      ],
+      "ref": "main",
+      "commitSha": "fd87a6c522dff5e5198a17d4e27d2926ce8b3dc4",
+      "entryFile": "themes/eva/EVATheme.swift",
+      "entry": "drawEVATheme",
+      "nitroEntry": null,
+      "previewPath": "dist/previews/hot.silencexsj.eva.jpg",
+      "packageSizeBytes": 1469074,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": true,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "b8bc563fab3e3b2f1d98701f1487664b6fa52af9445a048340baca02f5326b3a",
+          "size": 2019
+        },
+        {
+          "path": "themes/eva/EVATheme.swift",
+          "sha256": "8fb07583f7d290390ddcef78c2404a11a493de6037e7454fcd48ad0d3e1e6110",
+          "size": 347469
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_ae_back_hair.png",
+          "sha256": "2bb83db11e265e624d22a676c209ae252de3d14ee787ded557d0c188103ec0dd",
+          "size": 12507
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_ae_body.png",
+          "sha256": "7757cdadbb36254f467652e398c5337266b1ab3c9585fa12fbe51e34b50bbb45",
+          "size": 59566
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_ae_eye_ink.png",
+          "sha256": "1d68084142ab07054718c00f25b65d8dd2ccb5bf9b80933ae96cd91c1340d69e",
+          "size": 4884
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_ae_eyes.png",
+          "sha256": "5f1491507c9b688c20f1b4e1f55c6492b020021d1f573b6b9731e38d41625c59",
+          "size": 5791
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_ae_face.png",
+          "sha256": "3620da4bb90039dfc3f60c2e475f8170a859b44c4d0972b525caae549941f809",
+          "size": 12942
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_ae_fringe.png",
+          "sha256": "9b9ee383b289da2bb7a542123d3d20f0eddf08ccecd1f43442934800d5963a8f",
+          "size": 37239
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_ae_instruments.png",
+          "sha256": "8d9c18fba955f42da0c645af835010eb2fd9d4ca45933c7ab0fe111b5e63ee5b",
+          "size": 10049
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_d.png",
+          "sha256": "58c05474ab591c2b12fa8f6b45c0c6a6109c633fe3d0d0c101918e244d48e855",
+          "size": 201565
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_s_hair.png",
+          "sha256": "9d8cfda2bd3d52466f185b8581808d40a2f08812c12077e136896ba99dcd556e",
+          "size": 34549
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_s_head.png",
+          "sha256": "dddabead70dbf8a69fad86c95584d8e2d40df0b96c46fa2a422d173e792f727c",
+          "size": 26130
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_s_hips.png",
+          "sha256": "d1b2675c91b2426d3a160b0a41c2af5b7660cfe09f2acfba1be4bc5aebf0228c",
+          "size": 15077
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_s_left_arm.png",
+          "sha256": "cdb0942c3f944ad1d07aca63da8228d1961c0c1efcf081451f69fceb6d2ef728",
+          "size": 17285
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_s_right_arm.png",
+          "sha256": "841b23b3d7705c4f5a1a5623f14493ed0e5734411d917720ddcb041f4212969e",
+          "size": 14933
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_s_torso.png",
+          "sha256": "529eee597acdeea1aeffe9e72dc34c340ea2eece64754b6ebccb6db1380f72e4",
+          "size": 96356
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_x1.png",
+          "sha256": "790ac6cef34ff4bac0de05871ce62f4c0fef6571817335d1fb4bf18e74611129",
+          "size": 152063
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_x1_head.png",
+          "sha256": "46650131fa27deda81cb31725facb61dd1787b267464b0e8b9f2436cfc886b4f",
+          "size": 29022
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_x1_jaw.png",
+          "sha256": "9133afc3a691be3900750093ba53e8664b30543a76de1f02bb59b648f50bc11a",
+          "size": 9056
+        },
+        {
+          "path": "themes/eva/assets/eva_stage_x2.png",
+          "sha256": "6c8acfaa9be9f8010ce58b4d2a452f8b2c7e10c33f20bfacf28d1b0cd1f479a6",
+          "size": 168692
+        },
+        {
+          "path": "themes/eva/preview.jpg",
+          "sha256": "b80156575ab42c010a7cb40e81ae214022764a461fe7f0cc1a39c43b51ad2cf7",
+          "size": 211880
+        }
+      ]
+    },
+    {
+      "installId": "hot.silencexsj.eva_x1",
+      "id": "eva_x1",
+      "name": "EVA X1 · 初号机",
+      "shortTag": "初号觉醒",
+      "subtitle": "八角传送门开启，初号机踏裂地面",
+      "description": "选中主题即唤醒初号机。双脚落地后踏裂底板，抬头、张颚并以气浪震动座舱。任意档位或无档位信号时均可使用，车速、功率和氮气继续驱动仪表与机体灯光。",
+      "author": "SilenceXSJ",
+      "authorUrl": "https://github.com/SilenceXSJ",
+      "license": "GPL-3.0-only",
+      "version": "1.0.1",
+      "minAppVersion": null,
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "scifi",
+        "mechanical",
+        "racing"
+      ],
+      "repo": "https://github.com/SilenceXSJ/NinebotDash-Theme-EVA",
+      "subpath": "themes/eva_x1",
+      "mirrors": [
+        "https://gitee.com/SilenceXSJ/NinebotDash-Theme-EVA"
+      ],
+      "ref": "main",
+      "commitSha": "fd87a6c522dff5e5198a17d4e27d2926ce8b3dc4",
+      "entryFile": "EVAX1Theme.swift",
+      "entry": "drawEVAX1Theme",
+      "nitroEntry": null,
+      "previewPath": "dist/previews/hot.silencexsj.eva_x1.jpg",
+      "packageSizeBytes": 525825,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": false,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "d9217a938665311fbf833553006d424d13e6bb36121ab03f73414bb9970c038b",
+          "size": 1175
+        },
+        {
+          "path": "EVAX1Theme.swift",
+          "sha256": "3795d4991e75c226c429e3f815ce34bb05bf7f37a7a4d4d649c01e46653eb35c",
+          "size": 162570
+        },
+        {
+          "path": "assets/eva_stage_x1.png",
+          "sha256": "790ac6cef34ff4bac0de05871ce62f4c0fef6571817335d1fb4bf18e74611129",
+          "size": 152063
+        },
+        {
+          "path": "assets/eva_stage_x1_head.png",
+          "sha256": "46650131fa27deda81cb31725facb61dd1787b267464b0e8b9f2436cfc886b4f",
+          "size": 29022
+        },
+        {
+          "path": "assets/eva_stage_x1_jaw.png",
+          "sha256": "9133afc3a691be3900750093ba53e8664b30543a76de1f02bb59b648f50bc11a",
+          "size": 9056
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "5b426a45235b974f7fe41b01d70aec08e5a4089183dc4d6682ce9d4511e4bea1",
+          "size": 171939
+        }
+      ]
+    },
+    {
+      "installId": "hot.silencexsj.eva_x2",
+      "id": "eva_x2",
+      "name": "EVA X2 · 贰号机",
+      "shortTag": "兽化暴走",
+      "subtitle": "交叉斩击撕开座舱，贰号机解除拘束",
+      "description": "选中主题即触发贰号机的交叉斩击与碎片过场。红甲、四眼与刀锋在暴走座舱中随出力和氮气点亮。任意档位或无档位信号时均可使用。",
+      "author": "SilenceXSJ",
+      "authorUrl": "https://github.com/SilenceXSJ",
+      "license": "GPL-3.0-only",
+      "version": "1.0.1",
+      "minAppVersion": null,
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "scifi",
+        "mechanical",
+        "racing"
+      ],
+      "repo": "https://github.com/SilenceXSJ/NinebotDash-Theme-EVA",
+      "subpath": "themes/eva_x2",
+      "mirrors": [
+        "https://gitee.com/SilenceXSJ/NinebotDash-Theme-EVA"
+      ],
+      "ref": "main",
+      "commitSha": "fd87a6c522dff5e5198a17d4e27d2926ce8b3dc4",
+      "entryFile": "EVAX2Theme.swift",
+      "entry": "drawEVAX2Theme",
+      "nitroEntry": null,
+      "previewPath": "dist/previews/hot.silencexsj.eva_x2.jpg",
+      "packageSizeBytes": 446413,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": false,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "204993479013d3237bcf4e85034869426a314da0c84e10347d9e39e4174c009f",
+          "size": 1074
+        },
+        {
+          "path": "EVAX2Theme.swift",
+          "sha256": "76daa4af238dee80ae97109888dde5e2521b906bf2b1e97441e52a55f3c073bb",
+          "size": 108146
+        },
+        {
+          "path": "assets/eva_stage_x2.png",
+          "sha256": "6c8acfaa9be9f8010ce58b4d2a452f8b2c7e10c33f20bfacf28d1b0cd1f479a6",
+          "size": 168692
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "b397369d94961dfce94098864a1a174d1eb63a6881cd1cc49b79d12a8a1b3658",
+          "size": 168501
+        }
+      ]
+    },
+    {
+      "installId": "hot.silencexsj.misport_ultra",
+      "id": "misport_ultra",
+      "name": "MiSport Ultra",
+      "shortTag": "亮金双弧仪表",
+      "subtitle": "SU7 Ultra 风格 · 高能金色点阵 · 氮气加速光浪",
+      "description": "基于 @Fancy 的 MiSport 1.1.1 改制的非官方主题。极核 6.2 寸和 AE3 采用居中码表，左侧为电量，右侧为功率与挡位，底栏记录本次行程、胎压、续航和电压。九号由原车仪表显示挡位，功率在码表下方，4.3 寸加粗双弧，底栏避开原车指示灯。高功率或氮气触发时，金色光浪从车速数字向外展开，双弧变暗。极核保留两侧读数，九号隐藏功率行。时钟、胎压和天气保持常亮。支持导航分屏与自定义壁纸。",
+      "author": "@Fancy / SilenceXSJ",
+      "authorUrl": "https://github.com/zyfzsi",
+      "license": "GPL-3.0-only",
+      "version": "1.4.21",
+      "minAppVersion": "1.6.8",
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "scifi",
+        "racing",
+        "navigation"
+      ],
+      "repo": "https://github.com/SilenceXSJ/NinebotDash-Theme",
+      "subpath": "themes/misport_ultra",
+      "mirrors": [
+        "https://gitee.com/SilenceXSJ/NinebotDash-Theme"
+      ],
+      "ref": "main",
+      "commitSha": "7b152ee577cb88c0a4cd137c046b6836136aec31",
+      "entryFile": "MiSportUltraTheme.swift",
+      "entry": "drawMiSportUltraTheme",
+      "nitroEntry": "drawMiSportUltraNitro",
+      "previewPath": "dist/previews/hot.silencexsj.misport_ultra.jpg",
+      "packageSizeBytes": 208331,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": false,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": true,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": true
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "1071ec509a70b70df14b18c6ad23c49b77b21f0c5e99fcbfd2345fb29f0684d5",
+          "size": 1553
+        },
+        {
+          "path": "MiSportUltraTheme.swift",
+          "sha256": "06e41a54619e6defb78a7403797bc6685742c74d65b3146960d0868d88e5de89",
+          "size": 110039
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "2be605ce49c2c86a5c91c528b242227ce0ae524acf3a21e0c28107fae347ff8b",
+          "size": 96739
+        }
+      ]
+    },
+    {
+      "installId": "hot.waynedotapk.lfa_cluster",
+      "id": "lfa_cluster",
+      "name": "LFA 机械滑环",
+      "shortTag": "LFA 72V",
+      "subtitle": "雷克萨斯 LFA 机械滑环 · 72V 65A 五阶功率色域 · 导航滑环右移 · AE5i 专属",
+      "description": "极核 AE5i (1024×480) 专属版。致敬 Lexus LFA 机械滑环仪表，专为 72V 20串 + 65A 控制器与 15A 动能回收深度调校：超大环心车速、拉丝钛铝金属滑环、-1.5~7.2kW 进度刻度（功率区间递减）5+1阶细腻渐变光弧与外圈峰值记忆标、实时母线电流推算、起步 LFA 觉醒展开、高德导航滑环右移及防遮挡专属氮气爆发特效。已修复指针与功率数字不一致（改读宿主平滑通道）、km/h 遮挡与 TRIP 偏暗；环心速度数字居中于 POWER 标签与 km/h 之间并放大至内环宽度极限。",
+      "author": "RideSafe Wayne",
+      "authorUrl": "https://github.com/Waynedotapk",
+      "license": "UNLICENSED",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.8",
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "mechanical",
+        "racing",
+        "navigation"
+      ],
+      "repo": "https://github.com/Waynedotapk/ninebot-theme-lfa-cluster",
+      "subpath": "",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "25ac5512de3a44dca9da4e5bac831bee31dcaed5",
+      "entryFile": "LfaClusterTheme.swift",
+      "entry": "drawLfaClusterTheme",
+      "nitroEntry": "drawLfaClusterNitro",
+      "previewPath": "dist/previews/hot.waynedotapk.lfa_cluster.jpg",
+      "packageSizeBytes": 130496,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": false,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": false,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": true
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "ce798f30265944571586c82051fbf46e664b570d2cc15e372625c3b776ee2b8c",
+          "size": 1551
+        },
+        {
+          "path": "LfaClusterTheme.swift",
+          "sha256": "b2eb800fdbe5f175f671ea2b135c5f22eae7086842d0c7f798b7f6b5e32868c7",
+          "size": 63567
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "fb91a6e50c22494e5304a70f94fd1549da75c8961743b57e1d0275f01fda1856",
+          "size": 65378
+        }
+      ]
+    },
+    {
+      "installId": "hot.waynedotapk.motec_rally",
+      "id": "motec_rally",
+      "name": "WRC 赛车数据台",
+      "shortTag": "MoTeC 极核",
+      "subtitle": "极核专属 WRC / MoTeC 数据矩阵 · 14灯负荷条 · 压降估算 · 导航融合",
+      "description": "专为极核全系宽屏（6.2 寸 AE5i 1024×480、AE3 1600×770 及 7 寸全宽预适配）打造的 WRC / MoTeC 纯血数据采集风格仪表。顶部 14 颗圆形换挡/负荷 LED 灯带（绿→黄→红→峰蓝爆闪），左侧 -1.5~7.2 kW 纵向分段负荷条与数据源状态，中左超大高反差车速，右侧 2×2 清晰矩阵直显整数功率、母线电流、电池电压与负载压降估算（EST ΔV）及 SOC 电量，底栏极简汇总里程/时间/峰值/极速；支持高德导航热插拔与专属蓝光过载氮气特效。",
+      "author": "RideSafe Wayne",
+      "authorUrl": "https://github.com/Waynedotapk",
+      "license": "UNLICENSED",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.8",
+      "appearance": "dark",
+      "brands": [
+        "zeeho"
+      ],
+      "screens": [
+        "6.2inch",
+        "7inch"
+      ],
+      "tags": [
+        "racing",
+        "mechanical",
+        "navigation"
+      ],
+      "repo": "https://github.com/Waynedotapk/ninebot-theme-motec-rally",
+      "subpath": "",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "883f0c98200680435f93313f17cc5994306d8952",
+      "entryFile": "MotecRallyTheme.swift",
+      "entry": "drawMotecRallyTheme",
+      "nitroEntry": "drawMotecRallyNitro",
+      "previewPath": "dist/previews/hot.waynedotapk.motec_rally.jpg",
+      "packageSizeBytes": 121074,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": false,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": false,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": true
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "ade6af36e237467437355dbe93974b9d0d97643cf9ae5c503029a91244627805",
+          "size": 1528
+        },
+        {
+          "path": "MotecRallyTheme.swift",
+          "sha256": "c1d85ffbb829d927191f0a5f178fd2c2695e9885d0d283379a4632995d08ffaa",
+          "size": 42194
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "79573b7efe37276694b0be789844796c9ea9c41500985dbfaf73c5406aeda329",
+          "size": 77352
+        }
+      ]
+    },
+    {
+      "installId": "hot.waynedotapk.retro_twin_dial",
+      "id": "retro_twin_dial",
+      "name": "复古双炮筒",
+      "shortTag": "复古双指针",
+      "subtitle": "经典黑盘镀铬双炮筒 · 左速右功 -1.5~7kW · 极核 6.2 寸全宽对称",
+      "description": "致敬经典 Café Racer 复古机车双炮筒机械仪表：哑光炭黑盘面配多层拉丝镀铬金属外圈、暖象牙白精密刻度与配重橘红指针。左盘显示实时车速与滚轮里程窗，右盘采用固定 -1.5~7 kW 机械功率刻度（5-7 kW 红区、0~-1.5 kW 绿色动能回收区，无功率自动切纵向 G 值），中控集成复古油表式电量电压条与时钟，原生适配极核 AE5i 6.2 寸全宽屏、九号屏避让与高德导航热插拔。",
+      "author": "RideSafe Wayne",
+      "authorUrl": "https://github.com/Waynedotapk",
+      "license": "MIT",
+      "version": "1.0.2",
+      "minAppVersion": "1.6.8",
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "mechanical",
+        "racing",
+        "navigation"
+      ],
+      "repo": "https://github.com/Waynedotapk/ninebot-theme-retro-twin-dial",
+      "subpath": "",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "1f6c7f454ea70e97c0b5ac6c82bd08b74fa6d1f8",
+      "entryFile": "RetroTwinDialTheme.swift",
+      "entry": "drawRetroTwinDialTheme",
+      "nitroEntry": null,
+      "previewPath": "dist/previews/hot.waynedotapk.retro_twin_dial.jpg",
+      "packageSizeBytes": 104605,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": false,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": false,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": true
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "a3a273e6d1f05f344a08039f77863fd7266a8689f4b4d35a7689241133c1393d",
+          "size": 1399
+        },
+        {
+          "path": "RetroTwinDialTheme.swift",
+          "sha256": "cfd24e881b7b43d81aa4d1827ef6ebc9838acb62b6226fb9d1748bd751f06ee1",
+          "size": 39221
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "dc03b6102b282a1064c672db6999c6dd23b469207bab393f47bd26b82ce83cd3",
+          "size": 63985
+        }
+      ]
+    },
+    {
+      "installId": "hot.waynedotapk.vfd_digidash",
+      "id": "vfd_digidash",
+      "name": "JDM 荧光数码管",
+      "shortTag": "VFD 90s",
+      "subtitle": "90年代 JDM 荧光数码管 · 全宽功率扫条 · 矢量七段管 · 全尺寸适配",
+      "description": "致敬 Honda S2000 / 300ZX / AE86 90 年代 JDM 真空荧光数码管（VFD）仪表。纯矢量斜切七段管配未点亮暗影残影段，横贯 -1.5~7.2 kW 荧光分段功率扫条（无功率自动切纵向 ±G），左侧立体电池罐与琥珀电压，右侧时钟、整数功率与推算母线电流。全面适配九号 4.3/5/7 寸避让屏、极核 AE5i/AE3、左上/右下异形遮挡镜像、超宽双侧栏、手机横屏及高德导航热插拔，内置专属 VFD 过载氮气特效。",
+      "author": "RideSafe Wayne",
+      "authorUrl": "https://github.com/Waynedotapk",
+      "license": "UNLICENSED",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.8",
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "racing",
+        "scifi",
+        "navigation"
+      ],
+      "repo": "https://github.com/Waynedotapk/ninebot-theme-vfd-digidash",
+      "subpath": "",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "5656e46928cf880260e86f98f2e93ee2225bff4e",
+      "entryFile": "VfdDigidashTheme.swift",
+      "entry": "drawVfdDigidashTheme",
+      "nitroEntry": "drawVfdDigidashNitro",
+      "previewPath": "dist/previews/hot.waynedotapk.vfd_digidash.jpg",
+      "packageSizeBytes": 162439,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": false,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": false,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": true
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "b8ddd5fa072178156718ba11741241e81b2070aed2c2fc5988cd6ea5942bbf50",
+          "size": 1453
+        },
+        {
+          "path": "VfdDigidashTheme.swift",
+          "sha256": "c88c185d3912a9c04d266a858fdfd247c8d9ba12e2840ed43a26d5935f1c8b45",
+          "size": 72779
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "62b9c6bbb2d04d31c52cd17e9a8376a278cfea7d5f9090dc8de765cdc15a00d2",
+          "size": 88207
+        }
+      ]
+    },
+    {
+      "installId": "hot.wsxlma.ride_dash_eva",
+      "id": "ride_dash_eva",
+      "name": "RIDE DASH",
+      "shortTag": "EVA 仪表",
+      "subtitle": "蜂巢网格 · 斜纹警示带 · 自绘切角数字 · 档位六边形",
+      "description": "1:1 复刻 RIDE DASH OS v0.5-EVA 原型：尖顶蜂巢网格、上下斜纹警示带、自绘切角斜体数字（幽灵零补位）、档位双线六边形、输出与量程条、胎压与同步曲线底栏；警告、超载、驻车三种全屏状态按功率、氮气与整车电源触发，蜂巢底色跟随档位切换。",
+      "author": "小刘不柒糖",
+      "authorUrl": "https://github.com/wsxlma",
+      "license": "GPL-3.0-only",
+      "version": "1.7.2",
+      "minAppVersion": "1.7.0",
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "scifi",
+        "mechanical",
+        "racing"
+      ],
+      "repo": "https://github.com/wsxlma/ninebot-theme-ride-dash",
+      "subpath": "",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "9b7738ee2a999cd822d553765e858f0fb1660bfe",
+      "entryFile": "RideDashTheme.swift",
+      "entry": "drawRideDashTheme",
+      "nitroEntry": "drawRideDashNitroEffect",
+      "previewPath": "dist/previews/hot.wsxlma.ride_dash_eva.jpg",
+      "packageSizeBytes": 190376,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": true,
+        "nitroOpaqueTakeover": true,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "e859e7a113bc2b990c978ead166d0f0ad2e30fe8a3e6e157319766ec80ace46e",
+          "size": 1283
+        },
+        {
+          "path": "RideDashTheme.swift",
+          "sha256": "74d498bc8c27ed02ed74cb7564daaa4210d9f776da71a3f97a3e81312b0fbe8d",
+          "size": 95850
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "e08011f4ba876b7c748fac10023ea3f790e41b8f027bb13dacde3396da383c79",
+          "size": 93243
+        }
+      ]
+    },
+    {
+      "installId": "hot.yuyaojinyu.remq",
+      "id": "remq",
+      "name": "小蕾姆",
+      "shortTag": "Q版动图",
+      "subtitle": "多档位动态表情 · 停车秒睡",
+      "description": "Q 版蕾姆动态主题，档位一换就换表情，玩法是借鉴社区同人主题的思路，素材自己从片子剪的，蓝白配色。任何档位下停稳一秒即自动钻进被窝打盹，起步立刻苏醒。同人自用。",
+      "author": "yuyaojinyu",
+      "authorUrl": "https://github.com/yuyaojinyu",
+      "license": "GPL-3.0-only",
+      "version": "1.6.7",
+      "minAppVersion": "1.6.8",
+      "appearance": "light",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "minimal",
+        "navigation"
+      ],
+      "repo": "https://github.com/yuyaojinyu/remq-theme",
+      "subpath": "",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "eb554d68c747c94da3f57f88ad05af5e4f1104b2",
+      "entryFile": "RemQTheme.swift",
+      "entry": "drawRemQTheme",
+      "nitroEntry": "drawRemQNitro",
+      "previewPath": "dist/previews/hot.yuyaojinyu.remq.jpg",
+      "packageSizeBytes": 5864318,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": true,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": true
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "3419abd933a99c413e4de86ae45a205445e2a35cf4e409a6d7d0337f92b8e023",
+          "size": 2347
+        },
+        {
+          "path": "RemQTheme.swift",
+          "sha256": "14f900daf14f02d16f30c57e54a3114d825c987fdf758eb336cf2a07be2be94e",
+          "size": 84721
+        },
+        {
+          "path": "remq_a_0.png",
+          "sha256": "cb0bf88bf8d43968dbdbd357cb53463953662c3f64c37a620b62896fb636463a",
+          "size": 98623
+        },
+        {
+          "path": "remq_a_1.png",
+          "sha256": "efd880e429c4192b04608509bab754142ad55a117c1d4abf411e86c9bd24db13",
+          "size": 101261
+        },
+        {
+          "path": "remq_a_2.png",
+          "sha256": "277a3f256f5f431db3cb27e4ace8e8c3f8616a523ebcededceb43466652ba414",
+          "size": 103390
+        },
+        {
+          "path": "remq_a_3.png",
+          "sha256": "a608d0606ac159dbfb7a99f0bec1f4621615398969cd8665fdc62a6a9c8ed8a6",
+          "size": 105171
+        },
+        {
+          "path": "remq_a_4.png",
+          "sha256": "719e9eb91330ea27871449ceadbd120e246853a41146f0f5c62a48fbe3d3e452",
+          "size": 105675
+        },
+        {
+          "path": "remq_a_5.png",
+          "sha256": "5c914869501c1e6a1778fa12d7e5565308e5afb9e7a32ac8e8f38282f9f70841",
+          "size": 103870
+        },
+        {
+          "path": "remq_a_6.png",
+          "sha256": "7b1246aa1dd106cbb63210001331e541d6b7baedec11da229c642216a3947f77",
+          "size": 101189
+        },
+        {
+          "path": "remq_a_7.png",
+          "sha256": "458307d3a8080e4385113e8c818d8e8d0d51272c943d852758fdb26c7a064d8b",
+          "size": 99391
+        },
+        {
+          "path": "remq_e_0.png",
+          "sha256": "497e139a03ae10da2657c7659777cc71a320e72b91e0c2dd3ec50cc1f476fc4b",
+          "size": 85426
+        },
+        {
+          "path": "remq_e_1.png",
+          "sha256": "dcbf841d6115a0904fe0c6774c02389277b3aa2237fb1f5fa0266963890899cf",
+          "size": 88980
+        },
+        {
+          "path": "remq_e_2.png",
+          "sha256": "f0ed6c0acf851181081f3fb8a4c5043e4a9244210c71bf931f02caab6d81e454",
+          "size": 92173
+        },
+        {
+          "path": "remq_e_3.png",
+          "sha256": "4adb3d35c5311219811434f53e3d344c30dd953ea071a235a7c10d4acfcaa239",
+          "size": 93392
+        },
+        {
+          "path": "remq_e_4.png",
+          "sha256": "4e11dd9331ce94087a7ed85e9056dd05df630d54b72d048ebf2123e1fdbab30e",
+          "size": 88954
+        },
+        {
+          "path": "remq_e_5.png",
+          "sha256": "f41f61652c140f687f45dcc995cfc4f614bd122da127bdad0fc704e7a64d2cb9",
+          "size": 89165
+        },
+        {
+          "path": "remq_e_6.png",
+          "sha256": "c47e0a8099254d64020865352e07345b3e41ac855bc7e70a827243704c6ba0bb",
+          "size": 90376
+        },
+        {
+          "path": "remq_e_7.png",
+          "sha256": "db5b6fa025f1a8b2e50fa88e1c8126ba8f4eb9b7bc141a0d8551b8bb93dbd2e2",
+          "size": 89526
+        },
+        {
+          "path": "remq_d_0.png",
+          "sha256": "ab98d5ac3010660479279fefd5e38c5d4d64e8e5e572bffb59ba155f3d357895",
+          "size": 100169
+        },
+        {
+          "path": "remq_d_1.png",
+          "sha256": "d041a70cda09611f5ebeb1baa0122fa03e7c8328eabd76ccdf44a8cab33ef823",
+          "size": 101105
+        },
+        {
+          "path": "remq_d_2.png",
+          "sha256": "77e90f655bd209458b2427a304da220e97986173a86614ae47e1e0ba01acd37d",
+          "size": 102029
+        },
+        {
+          "path": "remq_d_3.png",
+          "sha256": "636f00248b85eef588b5998109d0ebb0de587f676333430b1f67829dca593223",
+          "size": 103926
+        },
+        {
+          "path": "remq_d_4.png",
+          "sha256": "86cfb1a11e0e5fbd30eeeaa7e4bc983f2a5f8807d472e6955ffef8c4bd2355d2",
+          "size": 107824
+        },
+        {
+          "path": "remq_d_5.png",
+          "sha256": "d06b1d01da128659f9e6d8492fcca45728eb9f0d7297db16a03ccc8a87727689",
+          "size": 108796
+        },
+        {
+          "path": "remq_d_6.png",
+          "sha256": "316d2d41ff942b1098499937987470f57db0c2f79004709fb5d75982d31ce822",
+          "size": 109069
+        },
+        {
+          "path": "remq_d_7.png",
+          "sha256": "7d35963f119a63035cb8b25527e8283fe71f9d8634b8203be4138670cde0b4b9",
+          "size": 108991
+        },
+        {
+          "path": "remq_s_0.png",
+          "sha256": "6dd4c9961fc37bea7aa9c50dec388e8965169a8b08f57975fa6cf2469ae4f148",
+          "size": 92206
+        },
+        {
+          "path": "remq_s_1.png",
+          "sha256": "c546a3727149a4f1edfa3f43bd642540d52d23b4285712d735eaad2ab15d826b",
+          "size": 90837
+        },
+        {
+          "path": "remq_s_2.png",
+          "sha256": "eae67aa5c30f994d7345d13e3d3f50897db22b2b871341136ef6742d0f65d380",
+          "size": 88852
+        },
+        {
+          "path": "remq_s_3.png",
+          "sha256": "6bc9c6d72b5a2e34c90f854cd49cbcd3c6b7c96663768144117c2ccafdb91693",
+          "size": 89575
+        },
+        {
+          "path": "remq_s_4.png",
+          "sha256": "8dda3c2a1b86769ac8431c3db2e564a812a270fde08b02bbaeff0a83a3e60edc",
+          "size": 91260
+        },
+        {
+          "path": "remq_s_5.png",
+          "sha256": "0ba47a7cb5d799941984d67ad4cf02207657c926bbdb2c8132087f755bd93cb5",
+          "size": 94345
+        },
+        {
+          "path": "remq_s_6.png",
+          "sha256": "27ed5629b3e2cdad27339f06e54365c8242bf856ade1688ca7a23ca5ebe00520",
+          "size": 97289
+        },
+        {
+          "path": "remq_s_7.png",
+          "sha256": "ee296d2a7993acf843f9129ad5220a24b73d03fffd2539155ee2cd2559b25ee4",
+          "size": 99282
+        },
+        {
+          "path": "remq_x1_0.png",
+          "sha256": "125edeec2b5f858eaf3e2db9c4d1575fdb77914faa97ece421d4e2b855cd6a8c",
+          "size": 100165
+        },
+        {
+          "path": "remq_x1_1.png",
+          "sha256": "e47ca48bdfbe5efb3b5348e37091c202f6cbbeb74ec68c7d544ebbc0e6723135",
+          "size": 99984
+        },
+        {
+          "path": "remq_x1_2.png",
+          "sha256": "ef89ce629d9dfef43086a0103da9f11059e94710455c68ada82d856a6044ed18",
+          "size": 101890
+        },
+        {
+          "path": "remq_x1_3.png",
+          "sha256": "de332ca3df1e56572a2ffc2e23c0d9c4854cfecc7d77135796aaa50b3d637bb1",
+          "size": 104209
+        },
+        {
+          "path": "remq_x1_4.png",
+          "sha256": "2e4665becb5c21c679df6e91fa460e155e30eee16a66ddbd408851037770e776",
+          "size": 105978
+        },
+        {
+          "path": "remq_x1_5.png",
+          "sha256": "f58de8c71de0ce0878455af44c961d7e5d54d8c8184055577fdb2a9754a7eb1c",
+          "size": 106302
+        },
+        {
+          "path": "remq_x1_6.png",
+          "sha256": "037d0da6e04f27a89140855e052e1d8c2af1ed159efaae243dbd4da6514be99b",
+          "size": 109456
+        },
+        {
+          "path": "remq_x1_7.png",
+          "sha256": "378bf123e632acc5c122e0bde74a1165a8cdaba1e225c01810685f8e5912fc35",
+          "size": 110538
+        },
+        {
+          "path": "remq_x2_0.png",
+          "sha256": "047b8744a1d62aa41533ade0b7e6bf35c81c061b08104e42e2b1f4b29f78c1b4",
+          "size": 100299
+        },
+        {
+          "path": "remq_x2_1.png",
+          "sha256": "d99b9a8d73a7658c4d83fcbbcf1b6dd9e9c376571dce4ceccb6431b3f627c87b",
+          "size": 98021
+        },
+        {
+          "path": "remq_x2_2.png",
+          "sha256": "903f3d4cd3f39c2faa48594886f38b5a8ed0fc1969d6efdedfd3b55014b81da4",
+          "size": 98573
+        },
+        {
+          "path": "remq_x2_3.png",
+          "sha256": "15b6a598ff87b7fbb6a84a35e93e16a73f4eb413b02f0426cd67338c0760be37",
+          "size": 100076
+        },
+        {
+          "path": "remq_x2_4.png",
+          "sha256": "0f7ae672429795e4ae138e226f34552c3cae1598517ab263f9cd508b68dfe7db",
+          "size": 101327
+        },
+        {
+          "path": "remq_x2_5.png",
+          "sha256": "22590ca3f147f4421f3366aced01b53cea62e714c0acaeb283ddf5434446a847",
+          "size": 101452
+        },
+        {
+          "path": "remq_x2_6.png",
+          "sha256": "17d16522f35182a894dfe449253b119f31951ca2b52a3dcdc1c12a6c08191d58",
+          "size": 101423
+        },
+        {
+          "path": "remq_x2_7.png",
+          "sha256": "85a18c953402cf20cd7d16b50c114e01db77e53c129eb3e09ed98f33051de06e",
+          "size": 99769
+        },
+        {
+          "path": "remq_p_0.png",
+          "sha256": "9ed81c3357e4ab2bb81158801efa2834079e850582f43e3790bbf1e124415732",
+          "size": 60114
+        },
+        {
+          "path": "remq_p_1.png",
+          "sha256": "e0a65c48736e5c2ea6eb2f4e650028cf4926e7453bcd23fabe54beddff924b05",
+          "size": 60830
+        },
+        {
+          "path": "remq_p_2.png",
+          "sha256": "36327edfd828ac3cce72721307410b820ebc3242d98bf6abe6442d08fe60e2f8",
+          "size": 61944
+        },
+        {
+          "path": "remq_p_3.png",
+          "sha256": "8d7c356e608097c240295a0fdb982cf5bf9ff604577b7d46aef19c9a71f1c709",
+          "size": 64663
+        },
+        {
+          "path": "remq_p_4.png",
+          "sha256": "e1d2cbf9e10a72add45151c5e9514adf51869c1037fc5887f6d4cec6f1db5426",
+          "size": 68347
+        },
+        {
+          "path": "remq_p_5.png",
+          "sha256": "bb5c9ebd4a4c7c16549bb56cf24e948cc32d741b6e7017f5bd3fc0576bdbd911",
+          "size": 69266
+        },
+        {
+          "path": "remq_p_6.png",
+          "sha256": "d7bd794740b11114cf8c6e698ade0f52ec657ee38973cb48194c8d1bab63c0a6",
+          "size": 69435
+        },
+        {
+          "path": "remq_p_7.png",
+          "sha256": "273b473d1479649f7ee27a5565d51dc8722314b93ee99e6c9cf09154f910facd",
+          "size": 68944
+        },
+        {
+          "path": "remq_sing_0.png",
+          "sha256": "79d1bd66a02b269f383ac3837cf786d1320cdf10221952d20a4865e89c07e19f",
+          "size": 101907
+        },
+        {
+          "path": "remq_sing_1.png",
+          "sha256": "68d7d3e29a5952b4573599e59dd97b2511054adafb72ad45b67d452f08db373b",
+          "size": 103772
+        },
+        {
+          "path": "remq_sing_2.png",
+          "sha256": "7313eb3aa49fe1c2e2051ce92e3b9bab14c34094cfea2ccaeb468e1450784e34",
+          "size": 103696
+        },
+        {
+          "path": "remq_sing_3.png",
+          "sha256": "e74398d0d2fb01f157b0be9d35b1176f504be7ba5f42e77b8cd9f3bdea376d6a",
+          "size": 104890
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "4a48667f57e570261cd27820c3982b26b9ac1cd249553005ba5f642e45904acd",
+          "size": 77863
+        }
+      ]
+    },
+    {
+      "installId": "hot.yuyaojinyu.snowy_christmas",
+      "id": "snowy_christmas",
+      "name": "雪夜圣诞",
+      "shortTag": "纯代码3D",
+      "subtitle": "纯代码 3D 实体圣诞树 · 测试版",
+      "description": "测试版主题：纯代码绘制的雪夜圣诞场景，不使用任何贴图。11 层 × 20 面真 3D 实体锥形圣诞树，层底外挑松针、双螺旋金色缎带、釉面彩球与松果，配雪地倒影、远山星空、远处雪松林与落雪；氮气抬头可以看到圣诞老人雪橇，另有速度环、功率条、档位礼物盒与底部状态栏。目前仍在调试阶段，显示细节与动效可能随版本调整。",
+      "author": "yuyaojinyu",
+      "authorUrl": "https://github.com/yuyaojinyu",
+      "license": "GPL-3.0-only",
+      "version": "0.1.11",
+      "minAppVersion": "1.6.8",
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "minimal",
+        "scifi"
+      ],
+      "repo": "https://github.com/yuyaojinyu/NinebotDash-SnowyChristmas",
+      "subpath": "",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "3935200863665c4e0c82ac25ee6f87f7d144ca5b",
+      "entryFile": "SnowyChristmasTheme.swift",
+      "entry": "drawSnowyChristmasTheme",
+      "nitroEntry": "drawSnowyChristmasNitro",
+      "previewPath": "dist/previews/hot.yuyaojinyu.snowy_christmas.jpg",
+      "packageSizeBytes": 211050,
+      "capabilities": {
+        "reactive": true,
+        "navigation": false,
+        "mapBackdrop": false,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": true,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": false
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "5bc6a7341889916e3038d53b409ad99c0c86817584253a73d669df81dc64bbbe",
+          "size": 1351
+        },
+        {
+          "path": "SnowyChristmasTheme.swift",
+          "sha256": "99022d95ca1cf042d56c1bb17270c343e79da5f2f89dbaab33576bf1ab940103",
+          "size": 124631
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "aadd930dd060576f76f6df669e06dff2c6274879a8b62c7872eef0bb70750a33",
+          "size": 85068
+        }
+      ]
+    },
+    {
+      "installId": "hot.zyfzsi.kuromi",
+      "id": "kuromi",
+      "name": "库洛米 · 甜酷日记",
+      "shortTag": "Live2D 甜心",
+      "subtitle": "多档位探头百变分镜 · 魔法换挡特效 · 暴走生气氮气冲刺",
+      "description": "专为女生打造的粉黑甜酷三丽鸥库洛米 Live2D 动态壁纸主题：每个档位拥有专属趣味镜头与萌系表情（左下大头探出偷瞄打盹、右下歪头乖巧甜笑、C位俏皮 Wink、左侧贴屏傲娇坏笑、左缘横向探头星眸雀跃、近景爱心眼心动全开），切档触发丝滑跳跃轨迹、缎带扫光与漫天爱心星屑特效；开启氮气瞬间爆发 3D 高速射线穿梭、音爆光环与握拳咬牙冒青筋的超萌暴走冲刺形态。",
+      "author": "@Fancy",
+      "authorUrl": "https://github.com/zyfzsi",
+      "license": "GPL-3.0-only",
+      "version": "1.1.0",
+      "minAppVersion": "1.6.8",
+      "appearance": "light",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "minimal",
+        "navigation"
+      ],
+      "repo": "https://github.com/zyfzsi/NinebotDash-Themes",
+      "subpath": "themes/kuromi",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "4c282d6348a58e7e88213f54fea43dbfcf894fd8",
+      "entryFile": "KuromiTheme.swift",
+      "entry": "drawKuromiTheme",
+      "nitroEntry": "drawKuromiNitro",
+      "previewPath": "dist/previews/hot.zyfzsi.kuromi.jpg",
+      "packageSizeBytes": 547429,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": true,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": true,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": true
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "b0f2813ded397ebc4a1485016779c3eafafcbc996a419d1b0627f29e9df5b71f",
+          "size": 2243
+        },
+        {
+          "path": "KuromiTheme.swift",
+          "sha256": "f5065d0733d7a49509ec604d12383e5aa74e94a0b03c0836d09f7f434f0d7838",
+          "size": 90749
+        },
+        {
+          "path": "assets/kuromi_tail.png",
+          "sha256": "c305a9eed0f6f85415c1f9012e509001a08c58703a27addf9f105dede39ce60d",
+          "size": 6191
+        },
+        {
+          "path": "assets/kuromi_body.png",
+          "sha256": "e1377bd3fdfcd9b3f36003a470eb72fe7e1a855bf1bc75d08b822dfdeb521e55",
+          "size": 14619
+        },
+        {
+          "path": "assets/kuromi_arm_l.png",
+          "sha256": "82b147816e1cc8d227b4f937a32322cfa8e51d6b42f795023742d25f5875d56d",
+          "size": 5899
+        },
+        {
+          "path": "assets/kuromi_arm_r.png",
+          "sha256": "88a101bb750ce8a4dbb33701125fb7b64c4ae14f2d3d0a765a619d97fc38f33b",
+          "size": 5955
+        },
+        {
+          "path": "assets/kuromi_fist_l.png",
+          "sha256": "33857118762e310707545d0884b34a0a66ff53e43100cb54b54f738dd3fca07a",
+          "size": 7762
+        },
+        {
+          "path": "assets/kuromi_fist_r.png",
+          "sha256": "cf955f3b8da98d983278ccd757904a6d6b9cef9fe7d430e98eb894f5c5358554",
+          "size": 7657
+        },
+        {
+          "path": "assets/kuromi_ear_l.png",
+          "sha256": "cee9968b288f0bf6f06cce3561031efe5ff24fcf59fedeee3c5f132fe74fdba8",
+          "size": 8627
+        },
+        {
+          "path": "assets/kuromi_ear_r.png",
+          "sha256": "5d3e0fb795f0aa6a307067cd285fed316d1db70f7622e11feaf730d7a43bf4ec",
+          "size": 9700
+        },
+        {
+          "path": "assets/kuromi_hood.png",
+          "sha256": "45b26aeaff9d770a38a5d22748dc4822a52b76a49108032db9f705e2c6988f08",
+          "size": 33125
+        },
+        {
+          "path": "assets/kuromi_bow.png",
+          "sha256": "5eded810a0d4a445cc078d267db6bdf9a6cf94118e43a6e3fd19927a4e401098",
+          "size": 16452
+        },
+        {
+          "path": "assets/kuromi_face_sleepy.png",
+          "sha256": "addc81a8ee29a2e94da9ccbabd860c413360f44521843bd225e05902dda4a533",
+          "size": 12913
+        },
+        {
+          "path": "assets/kuromi_face_sweet.png",
+          "sha256": "80f65541cda7d77a73a2e01db46e66c8a2b0ab2d0eaab70818c725844fd12aa8",
+          "size": 14712
+        },
+        {
+          "path": "assets/kuromi_face_wink.png",
+          "sha256": "0d00fec1cbaa1b44793ad89a6e97d080bba896aceafc9be8ce57454d90118d8d",
+          "size": 13890
+        },
+        {
+          "path": "assets/kuromi_face_smirk.png",
+          "sha256": "836400c5afda595cfe898722f82d5ed61aacddc6b14a86eeec047669e17f9ccf",
+          "size": 14841
+        },
+        {
+          "path": "assets/kuromi_face_star.png",
+          "sha256": "54c1b20333a5dfd4752738d95856fddf36b9e5b0d4f71a3b428aa0f34391331c",
+          "size": 16230
+        },
+        {
+          "path": "assets/kuromi_face_love.png",
+          "sha256": "b2c68a603b1e46080bb1a4c0d697758bf8a9bb72773e3934086f9c4e47a65609",
+          "size": 15886
+        },
+        {
+          "path": "assets/kuromi_face_half.png",
+          "sha256": "63a949e0b9c5a08247387510f7a108eceb1e821706c1b70338f759ba917955e6",
+          "size": 11339
+        },
+        {
+          "path": "assets/kuromi_face_closed.png",
+          "sha256": "8d2289349b8b7f3f487e9bee1492cfa3147eda50653da896c4ebbc27714f3506",
+          "size": 10518
+        },
+        {
+          "path": "assets/kuromi_face_shift.png",
+          "sha256": "e871c8a305884478a27bb4025048180ed8e1a04383c83f91dcde7d7c7e9fd852",
+          "size": 12860
+        },
+        {
+          "path": "assets/kuromi_face_angry.png",
+          "sha256": "0548c428c8fcbf4dac07902d7b692a980b05254ff137adc24207f23dafcbbd81",
+          "size": 19491
+        },
+        {
+          "path": "assets/kuromi_anger_mark.png",
+          "sha256": "90ef7d0bbaf0118a0c809e615cb4e24bd047e03cb3b130a7ef1a66d893666743",
+          "size": 10087
+        },
+        {
+          "path": "assets/kuromi_logo.png",
+          "sha256": "9afcf38809401d84ceff1700f1365d4496de7b691386ea4b6446d3dcb6082e97",
+          "size": 36692
+        },
+        {
+          "path": "assets/kuromi_baku.png",
+          "sha256": "538adaab4cb58c57cc16154a8946389f5d65fc7b0619c88061ac93a99583f57d",
+          "size": 22007
+        },
+        {
+          "path": "assets/kuromi_charm_wand.png",
+          "sha256": "96a204dc231826db887e98735eae5c42db1a12d3f4db96ef4b87b51e72db1c94",
+          "size": 11557
+        },
+        {
+          "path": "assets/kuromi_charm_cake.png",
+          "sha256": "109a502b0b736602e3a10cee3fec5492dcf8bb8548a96078b6336aff22bfbb94",
+          "size": 9859
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "140169828a266196bfef21cd87491e8ca117e993b1e43bf5c1035cb3a91ce348",
+          "size": 105568
+        }
+      ]
+    },
+    {
+      "installId": "hot.zyfzsi.misport",
+      "id": "misport",
+      "name": "MiSport",
+      "shortTag": "无框光域座舱",
+      "subtitle": "下半档位光晕变色 · 弧形滚动速度尺 · 双向无极功率条 · 点阵氮气",
+      "description": "纯黑无框极简座舱：上半纯黑高对比、下半地平线氛围与斜纹碳纤光晕随实车档位丝滑扫屏变色，中央宽体巨幅车速配双侧内弯滚动速度标尺与双向零点无极水平功率条，导航自动切换左侧全高大屏地图与右下角精简车况，支持自定义全屏通透静态壁纸，内置点阵透视流光专属氮气特效。",
+      "author": "@Fancy",
+      "authorUrl": "https://github.com/zyfzsi",
+      "license": "GPL-3.0-only",
+      "version": "1.1.1",
+      "minAppVersion": "1.6.8",
+      "appearance": "dark",
+      "brands": [
+        "all"
+      ],
+      "screens": [
+        "all"
+      ],
+      "tags": [
+        "scifi",
+        "racing",
+        "navigation"
+      ],
+      "repo": "https://github.com/zyfzsi/NinebotDash-Themes",
+      "subpath": "themes/misport",
+      "mirrors": [],
+      "ref": "main",
+      "commitSha": "4c282d6348a58e7e88213f54fea43dbfcf894fd8",
+      "entryFile": "MiSportTheme.swift",
+      "entry": "drawMiSportTheme",
+      "nitroEntry": "drawMiSportNitro",
+      "previewPath": "dist/previews/hot.zyfzsi.misport.jpg",
+      "packageSizeBytes": 171148,
+      "capabilities": {
+        "reactive": true,
+        "navigation": true,
+        "mapBackdrop": true,
+        "continuousDynamic": false,
+        "fullScreenMap": false,
+        "requiresNinebotBLE": false,
+        "usesGear": true,
+        "nitroOpaqueTakeover": false,
+        "customWallpaper": true
+      },
+      "files": [
+        {
+          "path": "theme.json",
+          "sha256": "5a4890e64c0482000bbad40b1fe693fa51e8be0dd0e8a183bdbf61ca3ab79869",
+          "size": 1306
+        },
+        {
+          "path": "MiSportTheme.swift",
+          "sha256": "ba350524832b028c8efef2f24c05c9e4bb3e5a2d66ad251ac2f9aeabc4338959",
+          "size": 105386
+        },
+        {
+          "path": "preview.jpg",
+          "sha256": "b8696fc615e5fd9c9e40824a2567c6aabd6975ccc223cfa16552658d649d5fd7",
+          "size": 64456
+        }
+      ]
+    }
+  ]
+}
